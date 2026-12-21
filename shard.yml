@@ -1,0 +1,10 @@
+name: ara3612
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Trail Routes Bearing & Waypoint Calculator — works bearings for trail routes from your own north/east offsets: distance, true and magnetic bearing, pace count (ARA 3612, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3612:
+    main: src/main.cr
